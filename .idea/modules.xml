@@ -2,6 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/02-clasesYmetodos/02-clasesYmetodos.iml" filepath="$PROJECT_DIR$/02-clasesYmetodos/02-clasesYmetodos.iml" />
       <module fileurl="file://$PROJECT_DIR$/02-variables-primitivas/02-variables-primitivas.iml" filepath="$PROJECT_DIR$/02-variables-primitivas/02-variables-primitivas.iml" />
       <module fileurl="file://$PROJECT_DIR$/curso_java.iml" filepath="$PROJECT_DIR$/curso_java.iml" />
     </modules>
