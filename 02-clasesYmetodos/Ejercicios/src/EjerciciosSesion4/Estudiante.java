@@ -20,6 +20,16 @@ public class Estudiante {
         return suma / notas.length;
     }
 
+    public double notaMasAlta(){
+        double notaAlta = notas[0];
+        for (double nota : notas){
+             if (nota > notaAlta){
+                 notaAlta = nota;
+             }
+        }
+        return notaAlta;
+    }
+
     public boolean aprobo(){
         if (promedio()>=3.0){
             return true;
