@@ -2,7 +2,7 @@ package EjerciciosSesion4;
 
 public class LibroMain {
     static void main(String[] args) {
-        Libro libro1 = new Libro("El mito", "Gabriel" , "200");
+        Libro libro1 = new Libro("El mito", "Gabriel" , 200);
         System.out.println("El libro es: " + libro1);
 
         Libro libro2 = new Libro("300");

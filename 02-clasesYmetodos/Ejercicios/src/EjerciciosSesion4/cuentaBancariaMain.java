@@ -1,7 +1,5 @@
 package EjerciciosSesion4;
 
-import java.util.Scanner;
-
 public class cuentaBancariaMain {
     static void main(String[] args) {
 

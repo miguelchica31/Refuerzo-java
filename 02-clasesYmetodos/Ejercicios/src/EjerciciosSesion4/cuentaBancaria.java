@@ -17,7 +17,7 @@ public class cuentaBancaria {
 
    public void depositar(double monto){
        if(monto > 0){
-           this.saldo = saldo;
+           this.saldo += monto;
            System.out.println("Su nuevo saldo es de: " + saldo);
        }
        else{
@@ -26,8 +26,8 @@ public class cuentaBancaria {
    }
 
    public void retirar(double monto){
-       if(monto < saldo){
-           this.saldo = saldo;
+       if(monto < saldo && monto <= saldo){
+           this.saldo -= monto;
            System.out.println("Su nuevo saldo es de: " + saldo);
        }
        else{
@@ -37,8 +37,8 @@ public class cuentaBancaria {
 
     @Override
     public String toString() {
-        return "cuentaBancaria{" +
-                "titular='" + titular + '\'' +
+        return
+                "Cuenta de: '" + titular + '\'' +
                 ", saldo=" + saldo +
                 '}';
     }

@@ -2,12 +2,13 @@ package EjerciciosSesion4;
 
 public class Libro {
 
-        String titulo, autor, paginas;
+        String titulo, autor;
+        int paginas;
 
         public Libro(){
             this.titulo = "";
             this.autor = "";
-            this.paginas = "";
+            this.paginas = 0;
             totalLibros ++;
         }
         public Libro(String titulo){
@@ -21,7 +22,7 @@ public class Libro {
             totalLibros ++;
         }
 
-        public Libro(String titulo, String autor, String paginas){
+        public Libro(String titulo, String autor, int paginas){
             this.titulo = titulo;
             this.autor = autor;
             this.paginas = paginas;
@@ -30,4 +31,12 @@ public class Libro {
 
         static int totalLibros = 0;
 
+    @Override
+    public String toString() {
+        return "Libro{" +
+                "titulo='" + titulo + '\'' +
+                ", autor='" + autor + '\'' +
+                ", paginas='" + paginas + '\'' +
+                '}';
+    }
 }
