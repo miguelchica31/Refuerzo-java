@@ -12,6 +12,10 @@ public class Estudiante {
         this.notas = notas;
     }
 
+    public String getNombre() {
+        return nombre;
+    }
+
     public double promedio(){
         double suma = 0;
         for (double nota : notas){

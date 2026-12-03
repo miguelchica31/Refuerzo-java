@@ -26,7 +26,7 @@ public class cuentaBancaria {
    }
 
    public void retirar(double monto){
-       if(monto < saldo && monto <= saldo){
+       if(monto > 0 && monto <= saldo){
            this.saldo -= monto;
            System.out.println("Su nuevo saldo es de: " + saldo);
        }
@@ -39,7 +39,7 @@ public class cuentaBancaria {
     public String toString() {
         return
                 "Cuenta de: '" + titular + '\'' +
-                ", saldo=" + saldo +
-                '}';
+                ", saldo=" + saldo
+                ;
     }
 }

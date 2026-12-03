@@ -5,15 +5,9 @@ public class Libro {
         String titulo, autor;
         int paginas;
 
-        public Libro(){
-            this.titulo = "";
-            this.autor = "";
-            this.paginas = 0;
-            totalLibros ++;
-        }
         public Libro(String titulo){
-            this.titulo = titulo;
-            totalLibros ++;
+            this(titulo, "Desconocido", 0);
+
         }
 
         public Libro(String titulo, String autor){
